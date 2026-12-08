@@ -1,22 +1,12 @@
-\# Git Practice - Nguyen Long
+\# Nguyễn Long
 
 
 
-\## Mục tiêu
+Xin chào, mình là Nguyễn Long.
 
-Thực hành quy trình làm việc với Git và GitHub.
+Mình đang học lập trình.
 
+Mình quan tâm đến gì đó.
 
-
-\## Nội dung
-
-\- Git Init
-
-\- Git Branch
-
-\- Git Commit
-
-\- Merge Conflict
-
-\- Pull Request
+MÌnh đang học git.
 
